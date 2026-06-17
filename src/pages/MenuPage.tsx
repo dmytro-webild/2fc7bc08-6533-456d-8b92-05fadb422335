@@ -1,6 +1,6 @@
 import FeaturesAttributeCards from '@/components/sections/features/FeaturesAttributeCards';
 import FeaturesImageBento from '@/components/sections/features/FeaturesImageBento';
-import { Flame } from "lucide-react";
+import { Flame, Anchor } from "lucide-react";
 import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 
 export default function MenuPage() {
