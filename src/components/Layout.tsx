@@ -18,6 +18,22 @@ export default function Layout() {
   {
     "name": "Réserver",
     "href": "/reserver"
+  },
+  {
+    "name": "Connexion",
+    "href": "#"
+  },
+  {
+    "name": "Hero",
+    "href": "#hero"
+  },
+  {
+    "name": "About",
+    "href": "#about"
+  },
+  {
+    "name": "Features",
+    "href": "#features"
   }
 ];
 
