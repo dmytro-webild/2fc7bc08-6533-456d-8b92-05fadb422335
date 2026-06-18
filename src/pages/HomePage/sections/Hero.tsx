@@ -20,7 +20,7 @@ export default function HeroSection(): React.JSX.Element {
             text: "RÉSERVER",
             href: "/reserver",
           }}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3FH8q27PQVWfElyXSwJ4BAgWFkz/uploaded-1781807504247-p51w8ni6.png"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3FH8q27PQVWfElyXSwJ4BAgWFkz/uploaded-1781807622629-7hjd51uv.png"
         />
         </SectionErrorBoundary>
       </div>
